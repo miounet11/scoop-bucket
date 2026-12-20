@@ -1,0 +1,37 @@
+{
+    "version": "0.5.3",
+    "description": "GG远程 (GGRemote) — 低延迟 4K 144Hz 跨平台远程控制与远程桌面软件",
+    "homepage": "https://www.ggremote.com/",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://www.ggremote.com/"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.5.3_x64-setup.exe#/setup.exe",
+            "hash": "57242379f0c11926ad661c526093f75728049181e2f6c369a8e1b51df7b47158"
+        }
+    },
+    "installer": {
+        "script": [
+            "Start-Process -Wait \"$dir\\setup.exe\" -ArgumentList '/S', \"/D=$dir\"",
+            "Remove-Item \"$dir\\setup.exe\" -Force -ErrorAction SilentlyContinue"
+        ]
+    },
+    "uninstaller": {
+        "script": [
+            "if (Test-Path \"$dir\\uninstall.exe\") { Start-Process -Wait \"$dir\\uninstall.exe\" -ArgumentList '/S' }"
+        ]
+    },
+    "checkver": {
+        "url": "https://www.ggremote.com/releases/desktop/latest.json",
+        "jsonpath": "$.platforms.windows-x86_64.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://s3.inping.com/ggremote/desktop/GGRemote_$version_x64-setup.exe#/setup.exe"
+            }
+        }
+    }
+}
