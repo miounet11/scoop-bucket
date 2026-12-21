@@ -1,5 +1,5 @@
 {
-    "version": "1.1.14",
+    "version": "1.1.17",
     "description": "Sub-20ms 4K remote desktop with zero-knowledge end-to-end encryption (Portable)",
     "homepage": "https://www.zippdesk.com/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://downapp.zippdesk.com/releases/Zipp_1.1.14_x64-portable.exe#/zipp.exe",
-            "hash": "76077479b8edb41d8e596a283a80cef27bd3342878d7ee66e2fdd05f464afff8"
+            "url": "https://downapp.zippdesk.com/releases/Zipp_1.1.17_x64-portable.exe#/zipp.exe",
+            "hash": "eb2ab0a26257a0e6fc69783e075c4895a114df2dd98ab8514dba750cffeb7eb1"
         }
     },
     "bin": "zipp.exe",
