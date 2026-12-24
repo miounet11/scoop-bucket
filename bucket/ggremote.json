@@ -1,5 +1,5 @@
 {
-    "version": "0.5.7",
+    "version": "0.5.12",
     "description": "GG远程 (GGRemote) — 低延迟 4K 144Hz 跨平台远程控制与远程桌面软件",
     "homepage": "https://www.ggremote.com/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.5.7_x64-setup.exe#/setup.exe",
-            "hash": "df6332fb143e110c7056c86b91d4a467aff53dd581dc0495a944272495104fa9"
+            "url": "https://s3.inping.com/ggremote/desktop/GGRemote_0.5.12_x64-setup.exe#/setup.exe",
+            "hash": "bd56b7047a0aa384f060c1ebe1c45397a423d967077a6c246a77a6f56dbca626"
         }
     },
     "installer": {
