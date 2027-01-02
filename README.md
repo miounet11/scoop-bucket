@@ -27,7 +27,7 @@ scoop install miounet11/ggremote
 | App | Version | Package | Official Website |
 | :--- | :---: | :--- | :--- |
 | `zipp` | `1.1.21` | `Zipp_1.1.21_x64-portable.exe` | [www.zippdesk.com](https://www.zippdesk.com/) |
-| `ggremote` | `0.7.8` | `GGRemote_0.7.8_x64-setup.exe` | [www.ggremote.com](https://www.ggremote.com/) |
+| `ggremote` | `0.7.9` | `GGRemote_0.7.9_x64-setup.exe` | [www.ggremote.com](https://www.ggremote.com/) |
 
 ## Links
 
